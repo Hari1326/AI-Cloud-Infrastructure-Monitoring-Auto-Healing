@@ -3,6 +3,24 @@
 
 ## OVERVIEW
 `This AI Cloud Infrastructure Monitoring & Auto-Healing project delivers an intelligent monitoring engine designed to keep cloud environments healthy and resilient. By tracking key performance metrics and detecting abnormal behavior, it automatically initiates healing actions to prevent system downtime. It reduces manual workloads, improves reliability, and supports smooth infrastructure operations for production-grade environments.
+
+Additionally, the project:
+
+1.Leverages machine learning (Isolation Forest) to detect anomalies in system metrics, enabling proactive interventions before failures occur.
+
+2.Provides automated recovery of critical services, reducing the need for manual troubleshooting.
+
+3.Includes a logging mechanism with time-stamped entries for auditing, debugging, and monitoring historical performance.
+
+4.Offers a modular structure, separating API, service logic, and model training for better maintainability and scalability.
+
+5.Supports API integration for exposing system health and service status, allowing dashboards or external monitoring tools to access real-time updates.
+
+6.Facilitates easy deployment using Docker, making the solution portable and reproducible across different cloud or on-prem environments.
+
+This combination of real-time monitoring, ML-based anomaly detection, and automated recovery ensures that the infrastructure remains highly available, stable, and efficient, demonstrating practical expertise in cloud operations, AI, and DevOps automation.
+
+
 ## FEATURES
 - Real-time monitoring of CPU, memory, and disk usage.
 - Automatic service restart for failed critical services.
